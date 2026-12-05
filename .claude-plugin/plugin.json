@@ -1,0 +1,11 @@
+{
+  "name": "analyst-skills",
+  "displayName": "Analyst Skills",
+  "version": "0.1.0",
+  "description": "Skills for business analysts: write testable acceptance criteria, review requirements, derive test cases, and flag untestable wording as you write.",
+  "author": { "name": "Muhsin Ayaz", "url": "https://github.com/muhsinayaz" },
+  "homepage": "https://github.com/muhsinayaz/analyst-skills",
+  "repository": "https://github.com/muhsinayaz/analyst-skills",
+  "license": "MIT",
+  "keywords": ["business-analysis", "requirements", "acceptance-criteria", "uat", "testing"]
+}

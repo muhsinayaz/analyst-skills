@@ -1,0 +1,12 @@
+{
+  "name": "muhsinayaz",
+  "description": "Plugins by Muhsin Ayaz for business analysis and testing work",
+  "owner": { "name": "Muhsin Ayaz", "url": "https://github.com/muhsinayaz" },
+  "plugins": [
+    {
+      "name": "analyst-skills",
+      "source": "./",
+      "description": "Write testable acceptance criteria, review requirements, derive test cases, and flag untestable wording."
+    }
+  ]
+}
