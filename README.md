@@ -103,8 +103,7 @@ claude plugin validate .          # manifest and skill checks
 claude --plugin-dir .             # try the plugin without installing it
 ```
 
-Most of the content was written with Claude Code and reviewed by me. The rules in the skills come from my own
-analysis and test work.
+Most of the content was written with Claude Code.
 
 ## License
 
